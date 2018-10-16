@@ -1,6 +1,6 @@
 ### BallsSeparation Privacy Policy
 
-In order to serve you better, please read this User Agreement carefully.
+In order to serve you better, please read this Privacy Policy carefully.
 1. Scope of application.
 This Agreement is an agreement with you to download, install, and use the services provided by the App.Everything you interact with or use with the App shall comply with this Agreement.
 
@@ -24,5 +24,3 @@ When you use the app, you need to understand that although the uploaded content 
 
 5. Additional Terms.
 We reserve the right to interpret this agreement.We will modify and improve the content of this agreement from time to time.If there is any modification, we will inform you by email or message, please pay attention to it.By continuing to use the services we provide, you agree to our modifications to this Agreement.
-
-Under the premise of ensuring the privacy of users, we will regularly detect the content published by App users through technical means.If we find any of the above, once we find out, we will process your account number and the relevant data will be sealed.If you violate the laws and regulations of your country or region, we will further cooperate with the investigation of relevant departments.
